@@ -13,7 +13,7 @@ summary: Prepara tu clúster de Kubernetes, el host de instalación, los nodos, 
 [role="lead"]
 Para una implementación de AI Data Engine (AIDE) con varios nodos, debes aportar tu propio clúster de Kubernetes. El instalador implementa AI Data Engine en tu clúster existente, pero no lo aprovisiona ni lo gestiona. Prepara el clúster, los nodos, el almacenamiento y el host del instalador antes de ejecutar el comando de instalación.
 
-Tu entorno debe cumplir los requisitos que se indican en las siguientes secciones antes de ejecutar el comando de instalación. Para obtener información sobre el dimensionamiento de los nodos, las versiones de Kubernetes compatibles y los puertos de red, consulta link:aide-requirements.html["Requisitos AIDE"].
+Tu entorno debe cumplir los requisitos de las siguientes secciones antes de ejecutar el comando de instalación. Para conocer el dimensionamiento de los nodos, la CPU, las versiones de Kubernetes compatibles y los puertos de red, consulta link:aide-requirements.html["Requisitos AIDE"].
 
 
 

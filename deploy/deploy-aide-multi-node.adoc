@@ -28,7 +28,7 @@ IMPORTANT: Si los nodos del clúster o el host del instalador solo pueden conect
 * Tu clúster de Kubernetes cumple los requisitos previos para clústeres de varios nodos descritos en link:multi-node-prerequisites.html["Requisitos previos para la implementación de AIDE en varios nodos"] y link:aide-requirements.html["Requisitos AIDE"].
 * El `aide` espacio de nombres existe en el clúster antes de ejecutar el comando de instalación.
 * Los nodos que programan las cargas de trabajo de AI Data Engine tienen las etiquetas de nodo descritas en link:multi-node-prerequisites.html#node-labels["Etiquetas de nodos"].
-* Hay un StorageClass configurado (nombre predeterminado: `aide-sc`) disponible en el clúster y se usa para los servicios de respaldo con estado de AIDE.
+* Hay un StorageClass configurado (nombre predeterminado: `aide-sc`) disponible en el clúster y se utiliza para los servicios de respaldo con estado en AIDE.
 
 
 *Almacenamiento y NetApp Console*

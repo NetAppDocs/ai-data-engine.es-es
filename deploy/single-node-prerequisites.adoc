@@ -13,7 +13,7 @@ summary: Prepara una máquina virtual Linux para una implementación de AIDE de 
 [role="lead"]
 Para una implementación de un solo nodo de AI Data Engine (AIDE), debes proporcionar una máquina virtual Linux. El instalador instala k3s, utiliza el almacenamiento local hostPath para el volumen de configuración de AIDE y configura los parámetros del kernel, los directorios del host y los recursos de Kubernetes. Prepara la máquina virtual comprobando el acceso y las herramientas, el espacio libre en disco, las reglas del cortafuegos y los paquetes del sistema operativo antes de ejecutar el comando de instalación.
 
-Tu máquina virtual debe cumplir los requisitos que se indican en las siguientes secciones antes de ejecutar el comando de instalación. Para obtener información sobre el dimensionamiento de la máquina virtual, los sistemas operativos compatibles y los puertos de red, consulta link:aide-requirements.html["Requisitos AIDE"].
+Tu VM debe cumplir los requisitos de las siguientes secciones antes de ejecutar el comando de instalación. Para conocer el dimensionamiento de la VM, la CPU, los sistemas operativos compatibles y los puertos de red, consulta link:aide-requirements.html["Requisitos AIDE"].
 
 
 
